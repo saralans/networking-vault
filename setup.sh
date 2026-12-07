@@ -17,8 +17,10 @@ echo "✓ Installed notion_sync.py → ~/.claude/tools/"
 # 3. Copy Claude commands
 cp commands/create-meeting.md ~/.claude/commands/create-meeting.md
 cp commands/extract-learning.md ~/.claude/commands/extract-learning.md
-cp commands/update-history.md ~/.claude/commands/update-history.md
+cp commands/log-meeting.md ~/.claude/commands/log-meeting.md
+cp commands/prep-meeting.md ~/.claude/commands/prep-meeting.md
 cp commands/draft-message.md ~/.claude/commands/draft-message.md
+cp commands/add-job.md ~/.claude/commands/add-job.md
 echo "✓ Installed commands → ~/.claude/commands/"
 
 # 4. Copy profile template (don't overwrite if already exists)
@@ -37,12 +39,16 @@ echo "   open ~/.claude/networking_profile.md"
 echo ""
 echo "2. Create a free Notion account at notion.so"
 echo ""
-echo "3. Create a Networking database in Notion with these properties:"
+echo "3. Duplicate the Notion template (one-click setup):"
+echo "   → see README for the template link"
+echo "   OR create a database manually with these properties:"
 echo "   Name (Title), LinkedIn (URL), Company (Text), Role (Text),"
 echo "   School/Personal (Multi-select), Relevance to AI (Text),"
-echo "   Last contact (Text), Reached out? (Checkbox), Responded? (Checkbox),"
+echo "   Last contact (Date), Reached out? (Checkbox), They Responded? (Checkbox),"
 echo "   Set Up Info Chat? (Checkbox), Info Chat? (Checkbox),"
-echo "   Asked for Referral? (Checkbox), Meeting Doc (URL), Message (Text)"
+echo "   Followed Up? (Checkbox), Activated Job Alerts? (Checkbox),"
+echo "   Asked for Referral? (Checkbox), Role Available? (Checkbox),"
+echo "   Applied? (Checkbox), LinkedIn Source (Select: Direct / Search)"
 echo ""
 echo "4. Create a Notion integration at notion.so/profile/integrations"
 echo "   → copy the API key"

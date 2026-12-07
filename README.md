@@ -62,29 +62,31 @@ This is what Claude reads to personalize the Learning section for every contact.
 ### 3. Set up Notion
 
 1. Create a free account at [notion.so](https://notion.so)
-2. Create a new **database** (not a blank page) named "Networking"
-3. Add these properties:
+2. **Duplicate the template** (easiest) — link in the section below, or create a database manually with these properties:
 
-| Property | Type |
-|----------|------|
-| Name | Title |
-| LinkedIn | URL |
-| Company | Text |
-| Role | Text |
-| School/Personal | Multi-select |
-| Relevance to AI | Text |
-| Last contact | Text |
-| Reached out? | Checkbox |
-| Responded? | Checkbox |
-| Set Up Info Chat? | Checkbox |
-| Info Chat? | Checkbox |
-| Asked for Referral? | Checkbox |
-| Meeting Doc | URL |
-| Message | Text |
+| Property | Type | Notes |
+|----------|------|-------|
+| Name | Title | Built-in |
+| LinkedIn | URL | |
+| Company | Text | |
+| Role | Text | |
+| School/Personal | Multi-select | Add options as you go |
+| Relevance to AI | Text | |
+| Last contact | **Date** | Must be Date type, not Text |
+| Reached out? | Checkbox | |
+| They Responded? | Checkbox | |
+| Set Up Info Chat? | Checkbox | |
+| Info Chat? | Checkbox | |
+| Followed Up? | Checkbox | |
+| Activated Job Alerts? | Checkbox | |
+| Asked for Referral? | Checkbox | |
+| Role Available? | Checkbox | |
+| Applied? | Checkbox | |
+| LinkedIn Source | Select | Options: Direct, Search — set automatically by the script |
 
-4. Go to [notion.so/profile/integrations](https://notion.so/profile/integrations) → **New integration** → copy the API key
-5. Open your Networking database → `...` → **Connections** → select your integration
-6. Copy the database ID from the URL: `notion.so/workspace/<DATABASE_ID>?v=...`
+3. Go to [notion.so/profile/integrations](https://notion.so/profile/integrations) → **New integration** → copy the API key
+4. Open your Networking database → `...` → **Connections** → select your integration
+5. Copy the database ID from the URL: `notion.so/workspace/<DATABASE_ID>?v=...`
 
 ### 4. Add environment variables
 
