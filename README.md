@@ -19,11 +19,14 @@ So I automated the notes. Now every meeting goes straight into Notion, structure
 Every contact gets a Notion page with:
 - **Context** — who they are, where you met, what you discussed
 - **Learning** — what you can specifically extract from this person given your background and goals (written by Claude, tailored to you)
-- **History** — chronological record of every interaction
+- **Meeting** — chronological notes from every conversation
 - **Open Questions** — what to dig into next time
 - **Messages** — drafting workspace for outreach
+- **Jobs** — relevant roles associated with this contact
 
 Claude writes directly to Notion via the API. No copy-paste.
+
+**Requires [Claude Code](https://claude.ai/code)** — Anthropic's free CLI tool. The script is the bridge between Claude and Notion; Claude Code is the interface that makes it useful.
 
 ---
 
